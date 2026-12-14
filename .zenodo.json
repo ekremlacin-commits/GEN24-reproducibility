@@ -1,0 +1,11 @@
+{
+  "title": "GEN24: synthetic fault-injection results and threshold sensitivity analysis",
+  "creators": [
+    {
+      "name": "Laçin, Ekrem"
+    }
+  ],
+  "description": "Scenario-level synthetic experiment audit results and verification script; no empirical animal records or private engine code.",
+  "upload_type": "dataset",
+  "version": "1.0.0"
+}

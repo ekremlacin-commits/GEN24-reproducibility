@@ -1,0 +1,3 @@
+# GEN24 synthetic experiment results — archive candidate v1.0.0
+
+Five scenario-level CSV extracts from the original scientific archives, with source member hashes and a standard-library Python verification script. Run `python verify.py` to reproduce detection counts and threshold sensitivity. No refitting is performed. This is a results-reanalysis archive, not the complete simulation generator or GEN24 implementation. Only selected synthetic scenario columns are retained; individual empirical records, serialized engines, private algorithms, logs and mutation source edits are excluded. Publication and licensing require author/TTO approval. No DOI has been assigned. Suggested release tag: v1.0.0.
