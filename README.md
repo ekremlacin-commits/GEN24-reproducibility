@@ -1,4 +1,3 @@
-# GEN24 synthetic experiment results — archive candidate v1.0.0
 
 # GEN24 — Synthetic Experiment Results and Reproducibility Materials
 
